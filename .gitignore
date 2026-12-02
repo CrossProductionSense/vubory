@@ -1,0 +1,14 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Ignore temporary & local build artifacts
+*.bak
+*.orig
+*.tmp
+*.log
+*.pdb
+*.obj
+*.dmp
+*.mdmp
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

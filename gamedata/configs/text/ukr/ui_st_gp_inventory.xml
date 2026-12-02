@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="ui_mm_desc_gamepad_inventory">
+		<text>Інвентар G.A.M.M.A.: пауза, поки відкритий інвентар, і вибір вигляду інвентарю.</text>
+	</string>
+	<string id="ui_mm_control_gamepad_gp_inventory_pause">
+		<text>Пауза в інвентарі</text>
+	</string>
+	<string id="ui_mm_control_gamepad_gp_inventory_pause_desc">
+		<text>Поки відкритий інвентар, обшук, торгівля або ремонт, світ стоїть. Підказки, порівняння та вага продовжують оновлюватися. Анімації (їжа, лікування, переодягання) програються одразу після закриття вікна.</text>
+	</string>
+	<string id="ui_gp_inv_hint_select">
+		<text>Узяти</text>
+	</string>
+	<string id="ui_gp_inv_hint_use">
+		<text>Вик.</text>
+	</string>
+	<string id="ui_gp_inv_hint_menu">
+		<text>Меню</text>
+	</string>
+	<string id="ui_gp_inv_hint_filter">
+		<text>Фільтр</text>
+	</string>
+	<string id="ui_gp_inv_hint_panel">
+		<text>Панель</text>
+	</string>
+	<string id="ui_gp_inv_hint_close">
+		<text>Закрити</text>
+	</string>
+
+	<string id="ui_gp_inv_hint_unequip">
+		<text>Зняти</text>
+	</string>
+	<string id="ui_gp_inv_hint_desc">
+		<text>Опис</text>
+	</string>
+	<string id="ui_gp_dit_no_consume_lb">
+		<text>%sЗахист від знищення інструмента розбирання,\nутримуйте [LB] для обходу%s</text>
+	</string>
+	<string id="ui_gp_st_awr_lb">
+		<text>%sДля запобігання випадковому розбиранню спорядження\nутримуйте [LB]%s</text>
+	</string>
+	<string id="ui_gp_dis_tool_low">
+		<text>Інструмент розбирання скоро зламається</text>
+	</string>
+</string_table>
